@@ -1,8 +1,9 @@
 // Entry for make.fun's "One Funny Line".
 //
-// The whole entry is one line, kept below as a constant: a fitness
-// tracker that congratulates its owner for burning 2,000 calories
-// while it sat on its charger all day. This program's only job is to
+// The whole entry is one line, kept below as a constant: an activity
+// log in which a fitness watch credits its owner with 2,000 calories
+// and 14,203 steps while it sat on its charger guarding the biscuit
+// tin. This program's only job is to
 // write those exact bytes to /output/entry.txt, so every run -- the
 // grader's included -- produces the identical file. Outside the
 // grader, MAKEFUN_OUTPUT_DIR stands in for /output:
@@ -13,7 +14,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  "My fitness tracker congratulated me for burning 2,000 calories today — a bold claim from a device that spent the whole day on its charger, guarding my snack drawer.";
+  "Activity log, Tuesday: my watch logged 2,000 calories burned and 14,203 steps — a personal best for a device that sat on its charger from 9:02 to 17:58, guarding the biscuit tin.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
